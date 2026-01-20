@@ -1,107 +1,175 @@
 <!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FastFD - OSOP Proje Raporu</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .vibrant-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
-        .card-hover:hover { transform: translateY(-5px); transition: 0.3s; }
-    </style>
-</head>
-<body class="bg-slate-50 text-slate-900 font-sans">
 
-    <header class="vibrant-gradient text-white py-16 px-6 text-center shadow-2xl">
-        <h1 class="text-5xl font-extrabold mb-4">Fast File Discovery Tool</h1>
-        <p class="text-xl text-blue-300 opacity-90 max-w-2xl mx-auto italic">
-            "Açık Kaynak İşletim Sistemleri Dersi Final Projesi - QLine OSOP Standartlarına Uygundur"
-        </p>
-        <div class="mt-8 flex justify-center gap-4">
-            <span class="bg-blue-600 px-4 py-2 rounded-full text-sm font-semibold uppercase tracking-wider">Python 3.12</span>
-            <span class="bg-green-600 px-4 py-2 rounded-full text-sm font-semibold uppercase tracking-wider">Multi-Threaded</span>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FastFD - Araştırma Raporu</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-gray-900 text-gray-100 font-sans antialiased">
+
+
+
+    <header class="bg-gray-800 border-b border-gray-700 shadow-lg">
+
+        <div class="container mx-auto px-6 py-8 flex justify-between items-center">
+
+            <div>
+
+                <h1 class="text-4xl font-bold text-blue-400 tracking-tight">
+
+                    <i class="fa-solid fa-bolt mr-2"></i>FastFD
+
+                </h1>
+
+                <p class="text-gray-400 mt-2">Fast File Discovery Tool - Teknik Araştırma Sonuçları</p>
+
+            </div>
+
+            <div class="hidden md:block">
+
+                <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm font-semibold">v1.0.0 Stable</span>
+
+            </div>
+
         </div>
+
     </header>
 
-    <main class="max-w-6xl mx-auto p-8">
+
+
+    <main class="container mx-auto px-6 py-12">
+
         
-        <div class="grid md:grid-cols-3 gap-8 mb-12">
-            <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-blue-500 card-hover">
-                <h3 class="text-slate-500 font-bold uppercase text-xs mb-2">Performans</h3>
-                <p class="text-4xl font-black text-slate-800">8.0x Hız</p>
-                <p class="text-sm text-slate-400 mt-2">Parallel Traversal sayesinde standart find'a göre artış.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+
+            <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-blue-500 transition duration-300">
+
+                <div class="text-blue-400 text-3xl mb-4"><i class="fa-solid fa-microchip"></i></div>
+
+                <h3 class="text-xl font-bold mb-2">Paralel Mimari</h3>
+
+                <p class="text-gray-400">Python <code>ThreadPoolExecutor</code> kullanılarak CPU çekirdek sayısına göre optimize edilmiş çoklu tarama.</p>
+
             </div>
-            <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-green-500 card-hover">
-                <h3 class="text-slate-500 font-bold uppercase text-xs mb-2">Güvenilirlik</h3>
-                <p class="text-4xl font-black text-slate-800">Self-Check</p>
-                <p class="text-sm text-slate-400 mt-2">Her başlangıçta otomatik sistem doğrulaması.</p>
+
+            <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-green-500 transition duration-300">
+
+                <div class="text-green-400 text-3xl mb-4"><i class="fa-solid fa-filter"></i></div>
+
+                <h3 class="text-xl font-bold mb-2">Akıllı Ignore</h3>
+
+                <p class="text-gray-400"><code>.gitignore</code> dosyalarını otomatik okur ve <code>node_modules</code> gibi ağır klasörleri taramaz.</p>
+
             </div>
-            <div class="bg-white p-8 rounded-2xl shadow-lg border-b-4 border-purple-500 card-hover">
-                <h3 class="text-slate-500 font-bold uppercase text-xs mb-2">Kapsam</h3>
-                <p class="text-4xl font-black text-slate-800">Regex</p>
-                <p class="text-sm text-slate-400 mt-2">Karmaşık dosya desenleri için tam destek.</p>
+
+            <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-purple-500 transition duration-300">
+
+                <div class="text-purple-400 text-3xl mb-4"><i class="fa-solid fa-code"></i></div>
+
+                <h3 class="text-xl font-bold mb-2">Regex Motoru</h3>
+
+                <p class="text-gray-400">Python <code>re</code> modülü ile dosya isimlerinde karmaşık desen araması yapabilme yeteneği.</p>
+
             </div>
+
         </div>
 
-        <section class="bg-white p-10 rounded-3xl shadow-xl mb-12">
-            <h2 class="text-3xl font-bold mb-8 border-b pb-4 flex items-center">
-                <span class="bg-blue-100 text-blue-600 p-2 rounded-lg mr-4">⚙️</span> 
-                Teknik Mimari ve Çalışma Prensibi
-            </h2>
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6">
-                    <div>
-                        <h4 class="font-bold text-lg text-blue-700">1. Thread Pool Executor</h4>
-                        <p class="text-slate-600 italic">CPU çekirdek sayısına göre optimize edilmiş iş parçacığı yönetimi ile eşzamanlı dizin tarama.</p>
-                    </div>
-                    <div>
-                        <h4 class="font-bold text-lg text-blue-700">2. Smart Ignore Algorithm</h4>
-                        <p class="text-slate-600 italic">node_modules, .git ve cache klasörlerini otomatik olarak eleyerek disk I/O yükünü %90 azaltma.</p>
-                    </div>
-                    <div>
-                        <h4 class="font-bold text-lg text-blue-700">3. Auto-Control Ability</h4>
-                        <p class="text-slate-600 italic">Erişim yetkisi (Permission Error) hatalarını otomatik tespit ederek kesintisiz tarama sağlama.</p>
-                    </div>
-                </div>
-                <div class="bg-slate-50 p-6 rounded-xl border border-dashed border-slate-300">
-                    <h4 class="text-center font-mono text-sm mb-4 text-slate-500 underline">Arama Akış Şeması</h4>
-                    <div class="space-y-2 font-mono text-xs">
-                        <div class="bg-blue-500 text-white p-2 rounded text-center">BAŞLAT (Self-Check)</div>
-                        <div class="text-center">↓</div>
-                        <div class="bg-slate-700 text-white p-2 rounded text-center">THREAD POOL (Paralel İşleme)</div>
-                        <div class="text-center">↓</div>
-                        <div class="bg-green-600 text-white p-2 rounded text-center">REGEX MATCHING</div>
-                        <div class="text-center">↓</div>
-                        <div class="bg-blue-500 text-white p-2 rounded text-center">VIBRANT UI OUTPUT</div>
-                    </div>
-                </div>
+
+
+        <section class="mb-16">
+
+            <h2 class="text-3xl font-bold mb-8 border-l-4 border-blue-500 pl-4">Performans Karşılaştırması</h2>
+
+            <div class="overflow-x-auto bg-gray-800 rounded-xl shadow-lg">
+
+                <table class="w-full text-left border-collapse">
+
+                    <thead>
+
+                        <tr class="bg-gray-700 text-gray-200 uppercase text-sm leading-normal">
+
+                            <th class="py-4 px-6">Özellik</th>
+
+                            <th class="py-4 px-6 text-red-400">Klasik Find</th>
+
+                            <th class="py-4 px-6 text-green-400">FastFD (Bizim Proje)</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody class="text-gray-300 text-sm font-light">
+
+                        <tr class="border-b border-gray-700 hover:bg-gray-750">
+
+                            <td class="py-4 px-6 font-bold">Algoritma</td>
+
+                            <td class="py-4 px-6">Serial (Tek Thread)</td>
+
+                            <td class="py-4 px-6">Parallel (Multi-Thread)</td>
+
+                        </tr>
+
+                        <tr class="border-b border-gray-700 hover:bg-gray-750">
+
+                            <td class="py-4 px-6 font-bold">I/O Yönetimi</td>
+
+                            <td class="py-4 px-6">Bloklayan I/O</td>
+
+                            <td class="py-4 px-6">Non-Blocking / Async Mantığı</td>
+
+                        </tr>
+
+                        <tr class="border-b border-gray-700 hover:bg-gray-750">
+
+                            <td class="py-4 px-6 font-bold">Ignore Yeteneği</td>
+
+                            <td class="py-4 px-6">Manuel (-prune)</td>
+
+                            <td class="py-4 px-6">Otomatik (.gitignore)</td>
+
+                        </tr>
+
+                        <tr class="hover:bg-gray-750">
+
+                            <td class="py-4 px-6 font-bold">UI / Çıktı</td>
+
+                            <td class="py-4 px-6">Siyah/Beyaz</td>
+
+                            <td class="py-4 px-6">Renkli & İkonlu</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
             </div>
+
         </section>
 
-        <section class="grid md:grid-cols-2 gap-8">
-            <div class="bg-white p-8 rounded-3xl shadow-md">
-                <h3 class="text-xl font-bold mb-4 text-slate-800">Otomasyon Yetenekleri</h3>
-                <ul class="space-y-3 text-slate-600">
-                    <li class="flex items-center"><span class="text-green-500 mr-2">✔</span> Auto Test (Self-Check)</li>
-                    <li class="flex items-center"><span class="text-green-500 mr-2">✔</span> Automated Bash Scripts</li>
-                    <li class="flex items-center"><span class="text-green-500 mr-2">✔</span> JSON-First Meta Data</li>
-                </ul>
-            </div>
-            <div class="bg-white p-8 rounded-3xl shadow-md">
-                <h3 class="text-xl font-bold mb-4 text-slate-800">AI Sentezi (Gemini)</h3>
-                <ul class="space-y-3 text-slate-600">
-                    <li class="flex items-center"><span class="text-blue-500 mr-2">◈</span> Gemini-Fast Research Result</li>
-                    <li class="flex items-center"><span class="text-blue-500 mr-2">◈</span> Infographic Generation</li>
-                    <li class="flex items-center"><span class="text-blue-500 mr-2">◈</span> Prompt Engineering Documentation</li>
-                </ul>
-            </div>
-        </section>
+
+
+        <footer class="text-center text-gray-500 py-6 border-t border-gray-800">
+
+            <p>&copy; 2026 Open Source Operating Systems Project. Generated by Gemini Pro.</p>
+
+        </footer>
+
     </main>
 
-    <footer class="text-center py-12 text-slate-400 text-sm">
-        <p>© 2026 QLine OSOP - Fast File Discovery Tool</p>
-        <p class="mt-2 uppercase tracking-widest font-bold">Academic Project Submission</p>
-    </footer>
-
 </body>
+
 </html>

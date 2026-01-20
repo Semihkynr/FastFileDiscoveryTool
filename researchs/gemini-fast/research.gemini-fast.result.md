@@ -1,14 +1,24 @@
-# Research Result for gemini-fast
-# Araştırma Sonucu
-Modern arama araçları I/O darboğazını aşmak için Parallel Directory Traversal kullanır. 
-Python `scandir` metodu, `os.listdir`'e göre %2-20 kat daha hızlı sonuç üretir.
+## 📊 Proje Çalışma Mantığı İnfografiği
 
-## Infographic (Mermaid)
+Aşağıdaki şema, Fast File Discovery Tool'un (FastFD) paralel mimarisini ve karar mekanizmasını özetlemektedir:
+
 ```mermaid
-graph LR
-    User-->Regex_Engine
-    Regex_Engine-->Parallel_Scanner
-    Parallel_Scanner-->Threads
-    Threads-->Disk_IO
-    Disk_IO-->Smart_Ignore
-    Smart_Ignore-->Result_UI
+graph TD
+    A([🏁 Başlat: Kullanıcı Girdisi]) --> B{Regex Geçerli mi?}
+    B -- Hayır --> Z[❌ Hata ve Çıkış]
+    B -- Evet --> C[⚙️ ThreadPoolExecutor Oluştur]
+    
+    C --> D[🧵 Worker Thread 1]
+    C --> E[🧵 Worker Thread 2]
+    C --> F[🧵 Worker Thread 3]
+    
+    D & E & F --> G{📂 Dizin Kontrolü}
+    
+    G -- .git / node_modules --> H[⛔ Akıllı Ignore: Atla]
+    G -- Normal Klasör --> I[🔁 Kuyruğa Ekle]
+    G -- Dosya --> J{Regex Eşleşiyor mu?}
+    
+    J -- Evet --> K[✅ Sonuç Listesine Ekle]
+    J -- Hayır --> L[⏭️ Devam Et]
+    
+    K --> M[🎨 Renkli UI Çıktısı]
