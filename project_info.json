@@ -1,0 +1,17 @@
+{
+  "projectName": "Fast File Discovery Tool",
+  "category": "Open Source Operating Systems",
+  "author": "Semih Kaynar",
+  "version": "1.0.0",
+  "description": "A high-performance file search tool using parallel directory traversal and regex matching.",
+  "features": [
+    "Parallel Directory Traversal",
+    "Smart .gitignore Awareness",
+    "Self-Check (Auto-Test) Capability",
+    "Vibrant ANSI CLI Interface"
+  ],
+  "requirements": {
+    "os": "Cross-platform",
+    "language": "Python 3.12"
+  }
+}
